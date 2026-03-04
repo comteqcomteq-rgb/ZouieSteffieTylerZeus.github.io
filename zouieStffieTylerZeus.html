@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ZouieSteffieTylerZeus Car Rental</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #1e2a38;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background: #111;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .car-img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        input, select {
+            padding: 10px;
+            width: 100%;
+            margin: 10px 0;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+
+        .contact-buttons a {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #1e2a38;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        @media(max-width:600px){
+            header { padding:20px; }
+            section { padding:20px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ZouieSteffieTylerZeus Car Rental</h1>
+    <p>🚗 Mitsubishi Xpander 7-Seater for Rent</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#booking">Booking</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section>
+    <div class="container">
+        <div class="card">
+            <h2>Mitsubishi Xpander 7-Seater</h2>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6d/Mitsubishi_Xpander_2018.jpg" class="car-img">
+            <p>✔ Good for Family Trips</p>
+          
+            <p>✔ With Driver Option Available</p>
+            <h3>Starting at ₱3,500 per day in Metro Manila </h3>
+        </div>
+    </div>
+</section>
+
+<section id="booking">
+    <div class="container">
+        <div class="card">
+            <h2>📅 Book Now</h2>
+            <form>
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="Contact Number" required>
+                <input type="date" required>
+                <input type="date" required>
+                
+                <select required>
+                    <option value="">Select Payment Method</option>
+                    <option>GCash Downpayment</option>
+                    <option>Bank Transfer</option>
+                    <option>Pay on Pickup</option>
+                </select>
+
+                <button type="submit">Submit Booking</button>
+            </form>
+
+            <p><strong>Downpayment Details:</strong></p>
+            <p>GCash: 09950826494</p>
+            <p>Bank: BDO / BPI - Account Name: ZouieSteffieTylerZeus Car Rental</p>
+        </div>
+    </div>
+</section>
+
+<section id="location">
+    <div class="container">
+        <div class="card">
+            <h2>📍 Our Location</h2>
+            <iframe src="https://www.google.com/maps?q=North+Caloocan&output=embed"></iframe>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <div class="card">
+            <h2>💬 Contact Us</h2>
+            <div class="contact-buttons">
+                <a href="https://wa.me/639XXXXXXXXX" target="_blank">WhatsApp</a>
+                <a href="https://m.me/yourfacebookpage" target="_blank">Messenger</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 ZouieSteffieTylerZeusy Car Rental | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
